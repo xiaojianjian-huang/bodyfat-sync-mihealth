@@ -1,0 +1,15 @@
+# 构建产物
+build/
+*.class
+*.dex
+*.apk.idsig
+*.jks
+*.keystore
+
+# 本地环境
+local.properties
+.idea/
+.gradle/
+
+# 系统
+.DS_Store
